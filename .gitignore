@@ -2,3 +2,28 @@
 data/raw/
 data/jolpica-f1-csv.zip
 __pycache__/
+
+# Local Python environments
+.venv/
+venv/
+env/
+
+# Python bytecode
+*.py[cod]
+
+# Generated experiment data and model artifacts
+/data/coreset_*.csv
+/data/encoded_split.npz
+/data/encoding_info.json
+/data/full_model_*.csv
+/data/full_ols.npz
+/data/full_ridge.npz
+/data/ridge_validation.csv
+/data/sampling_*.csv
+/data/split_info.json
+/data/test.csv
+/data/train.csv
+/data/endterm_2000/
+
+# Generated report figures
+/report/figures/endterm/

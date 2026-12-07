@@ -15,6 +15,7 @@ PIT_CUTOFF_S = 10.0  # a stop this far above its race median is a repair or pena
 
 log = []
 def step(name, frame):
+
     log.append((name, len(frame)))
     return frame
 
